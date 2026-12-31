@@ -22,11 +22,11 @@ Tomodachi Life: Living the Dream is a social simulation game for Nintendo Switch
 
 | Property | Value |
 |---|---|
-| Format | NSP / XCI |
+| Format | NSP |
 | Version | 1.0.0 |
-| File size | _(fill in)_ |
-| Firmware | _(fill in)_ |
-| Checksum | _(fill in)_ |
+| File size | 6.7 GB |
+| Firmware | 20.5.0 |
+| Checksum | 0100CA502552A000 |
 
 ## Emulator setup (Ryujinx)
 
