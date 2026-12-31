@@ -44,8 +44,11 @@ Tomodachi Life: Living the Dream is a social simulation game for Nintendo Switch
 
 ## Screenshots
 
-See the `Screenshots` folder.
+## Screenshots
 
+![Tomodachi Life character creation](Screenshots/tomodachi-dream-life-ss-2-480x270.webp)
+![Tomodachi Life island overview](Screenshots/tomodachi-dream-life-ss-3-480x270.webp)
+![Tomodachi Life miis](Screenshots/tomodachi-dream-life-ss-4-480x270.webp)
 ## FAQ
 
 **Does it work on Windows?**
