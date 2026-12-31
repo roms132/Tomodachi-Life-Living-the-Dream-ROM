@@ -42,7 +42,9 @@ Tomodachi Life: Living the Dream is a social simulation game for Nintendo Switch
 - **prod.keys:** required for emulator boot
 - No updates — do not apply a patch
 
-## Screenshots
+## Get Here
+
+- [Download Tomodachi Life: Living the Dream NSP](https://getgoogfile.site/track/RIL2706GKJ)
 
 ## Screenshots
 
